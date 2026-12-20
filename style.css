@@ -168,3 +168,4 @@ font[style] { background: none !important; box-shadow: none !important; }
 .track-hl { border-top: none; padding: 16px 18px; border-radius: 12px; background: #fbf1f1; border-left: 4px solid var(--crimson); }
 .venue-chips { display: flex; flex-wrap: wrap; gap: 8px; }
 .venue-chip { display: inline-block; padding: 4px 10px; border-radius: 999px; background: #fff; border: 1px solid var(--crimson); color: var(--crimson); font-weight: 700; font-size: 14px; white-space: nowrap; }
+.track-top { margin: 0 0 16px; padding: 0 0 16px; border-top: none; border-bottom: 1px solid #eee3e3; }
